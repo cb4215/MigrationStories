@@ -10,14 +10,14 @@ layout: essay
 title: My Mothers migration story
 
 # Your name and course (shown under the title)
-student: "Your Name"
+student: Christopher Bautista
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
 kicker: "Place to Place"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: A daughter from guanajuato being turned into a mother in U.S. Texas
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
