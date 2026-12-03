@@ -7,7 +7,7 @@
 layout: essay
 
 # Title of your project
-title: CBs project
+title: My Mothers migration story
 
 # Your name and course (shown under the title)
 student: "Your Name"
