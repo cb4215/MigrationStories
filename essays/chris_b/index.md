@@ -23,8 +23,7 @@ summary: A daughter from guanajuato being turned into a mother in U.S. Texas
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/placeholder.svg
 lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
-
+lead-image-caption: Estefani Perez with her two eldest children infront of Idea Public Schools (taken in 2014 of May)
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
 ---
@@ -45,9 +44,8 @@ lead-image-caption: "What the image shows, who is in it, and the source. Example
   ============================================================
 {% endcomment %}
 
-This is a sample introduction. In a finished essay, this paragraph introduces readers to your family migration story:  naming who they are and their relationship to the student, why they moved, where they moved from and where they settled.It names the people and places and gives just enough background to make readers curious. A student would write about 100 to 120 words here. 
-
-## Subheader 1: The Journey Historical context and impacts (4-8 words)
+My mother Estefani is a strong woman who left her life in guanajuato to join my father on giving their children a better opportunity in the United States. They settled down in Austin, Texas giving birth to four kids Sam, Chris, Balian and Helem. coming to a new place she had to learn her new role in a new community, and new skills that will help her grow.
+## Subheader 1: Crossing and settling in a new place
 
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
