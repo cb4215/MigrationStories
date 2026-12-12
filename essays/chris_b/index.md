@@ -80,7 +80,11 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+ Before migrating, estefani had many memories of growing up in Mexico.She would spend
+time with her family but one tradition that she remebers was Día de Muertos, when her
+grandparents took her to clean family graves, leave flowers, and pray. She also
+remembered waiting for her father to bring home roasted chicken from the city. These
+memories show how important family and culture were in her childhood
 
 ## Subheader 4: 4-8 words Identity and Place in Society
 
