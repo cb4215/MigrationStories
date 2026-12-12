@@ -57,11 +57,9 @@ My family's migration from Guanajuato, Mexico, to Austin, Texas, was motivated b
   caption="Estefani shares her experiences migrating to the United States and raising her family. Oral history interview by Christopher Bautista."
 %}
 
-In this interview, Estefani explains that she never originally imagined moving to the United States. When she met my father, who was her boyfriend at the time, he suggested that they move together. At only 19 years old, she came with him without knowing that she would eventually raise a family and build her life here.
+In this interview, Estefani explains that she never planned on moving to the United States. She moved with my father who was her boyfriend at that time, he asked her if she would go with him to the United States . At only 19 years old, she came with him without the thought of building a life here.
 
-When she first arrived, adjusting to the United States was difficult. She felt lost and isolated because she did not know English, could not drive, did not have a job, and had no support network. She also explained that she sometimes felt depressed because she did not know where to go or who to turn to.
-
-Her perspective changed after having children. She decided to stay because she saw more educational opportunities for her children in the United States. Moving also changed her responsibilities. In Mexico, she had been a daughter who relied on her parents. In the United States, she became a mother responsible for raising her children and supporting their education. Her experience shows how migration can change not only where someone lives, but also their responsibilities and future goals.
+Her perspective changed after having children. She decided to stay because she saw more opportunities for her children in the United States. Moving also changed her responsibilities. In Mexico, she had been a daughter, in the United States, she became a mother responsible for raising her children and supporting their education. Her experience shows how migration can change their responsibilities and future goals.
 
 
 ## Subheader 3:  Meaningful object, song, food 
