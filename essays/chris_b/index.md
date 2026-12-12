@@ -99,7 +99,7 @@ behind. It shows you can still bring your tradition to a new place regardless of
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Perez, Estefani. Oral history interview. Interviewed by Christopher Bautista. Phone call, November, 5, 2026
 
 ### Secondary sources
 
