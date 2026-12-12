@@ -50,26 +50,18 @@ My mother Estefani is a strong woman who left her life in guanajuato to join my 
 My family's migration from Guanajuato, Mexico, to Austin, Texas, was motivated by the desire for better opportunities, particularly for the children and future generations of the family. Their decision reflects a larger pattern of Mexican migration to the United States, where families moved in search of improved economic conditions, better employment opportunities, and a higher quality of life. Historically, economic differences between Mexico and the United States encouraged migration, as American employment opportunities offered families the possibility of earning more and building a more financially stable future
 
 
-## Subheader 2: Personal context and impact on family (4-8 words)
-
-{% comment %}
-  AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
-  VIDEO: to use YouTube instead, delete the audio block and paste this in its place:
-
-  {% include essay/video.html
-    url="https://www.youtube.com/watch?v=XXXXXXXXXXX"
-    caption="10-25 words: who is speaking, what they describe, and a citation."
-  %}
-{% endcomment %}
+## Subheader 2: Migration, Family, and New Responsibilities
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  file="audio/sample2-clip.wav"
+  caption="Estefani describes why she moved to the United States at 19 and how becoming a mother influenced her decision to stay. Oral history interview by Christopher Bautista, November 5, 2026."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+In this interview, Estefani explains that she never originally imagined moving to the United States. When she met my father, who was her boyfriend at the time, he suggested that they move together. At only 19 years old, she came with him without knowing that she would eventually raise a family and build her life here.
 
-This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+When she first arrived, adjusting to the United States was difficult. She felt lost and isolated because she did not know English, could not drive, did not have a job, and had no support network. She also explained that she sometimes felt depressed because she did not know where to go or who to turn to.
+
+Her perspective changed after having children. She decided to stay because she saw more educational opportunities for her children in the United States. Moving also changed her responsibilities. In Mexico, she had been a daughter who relied on her parents. In the United States, she became a mother responsible for raising her children and supporting their education. Her experience shows how migration can change not only where someone lives, but also their responsibilities and future goals.
 
 
 ## Subheader 3:  Meaningful object, song, food 
