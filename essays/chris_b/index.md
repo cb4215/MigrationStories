@@ -21,7 +21,7 @@ summary: A daughter from guanajuato being turned into a mother in U.S. Texas
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image:8BE61F48-9A0F-46B1-B32B-7B167AEE82BE.jpeg
+lead-image:img:src="8Be61F48-9A0F-46B1-B32B-7B167AEE82BE.jpeg"
 lead-image-alt: "Short description of the image for screen readers"
 lead-image-caption: Estefani Perez with her two eldest children infront of Idea Public Schools (taken in 2014 of May)
 # To hide an unfinished essay from the home page, remove the # in front of the next line
