@@ -81,7 +81,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 %}
 Before migrating, Estefani had many memories of growing up in Mexico. She would spend time with her family, but one tradition she remembers was Día de Muertos, when her grandparents took her to clean family graves, leave flowers, and pray. She also remembered waiting for her father to bring home roasted chicken from the city. These memories show how important family and culture were in her childhood.
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Subheader 4: New home, same identity
 
 {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
@@ -89,12 +89,13 @@ Before migrating, Estefani had many memories of growing up in Mexico. She would 
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+Even after moving to the United States, Estefani never felt that she had to leave her Mexican identity behind. She continued expressing her culture through the food she cooked, the traditions like día de los muertos and music. She said that Mexican culture stays with a person no matter where they move because "no puedes cambiar algo que ya eres." 
 
+When Estefani first arrived in the United States, adjusting to a new community was difficult because it was a new place and new people, but she  remembers the help from people at clinics and stores. Over time, she built a life in the United States while continuing to share her traditions with her children. Today, she says she feels proud, peaceful, and happy with what she has accomplished. Her experience shows that someone can build a new life in another country without losing the culture.
 
 ## Subheader 5: What this project taught me 
 
-After completing this interview and the webstie thats currently being read by you guys, ive learned that the identity of someone cannot change because it is who they are no matter where they move that their traditions, food and music will always follow them to any place as Estefani said "No puedes cambiar algo que ya eres". Her story shows that leaving your country of orgin does not mean leaving everything
+After completing this interview and the webstie thats currently being read by you guys, ive learned that the identity of someone cannot change because it is who they are no matter where they move that`` their traditions, food and music will always follow them to any place as Estefani said "No puedes cambiar algo que ya eres". Her story shows that leaving your country of orgin does not mean leaving everything
 behind. It shows you can still bring your tradition to a new place regardless of the place.
 
 
