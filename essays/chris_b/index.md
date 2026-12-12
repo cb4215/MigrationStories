@@ -103,4 +103,5 @@ Perez, Estefani. Oral history interview. Interviewed by Christopher Bautista. Ph
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Mexican Immigrants in the United States by Andres Ayala and Jeanne Batalova
+Sonia Nazario’s Enrique’s Journey (2002)
