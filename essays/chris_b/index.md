@@ -53,8 +53,8 @@ My family's migration from Guanajuato, Mexico, to Austin, Texas, was motivated b
 ## Subheader 2: Migration, Family, and New Responsibilities
 
 {% include essay/audio.html
-  file="audio/sample2-clip.wav"
-  caption="Estefani describes why she moved to the United States at 19 and how becoming a mother influenced her decision to stay. Oral history interview by Christopher Bautista, November 5, 2026."
+  file="audio/sample3-clip.mp3"
+  caption="Estefani shares her experiences migrating to the United States and raising her family. Oral history interview by Christopher Bautista."
 %}
 
 In this interview, Estefani explains that she never originally imagined moving to the United States. When she met my father, who was her boyfriend at the time, he suggested that they move together. At only 19 years old, she came with him without knowing that she would eventually raise a family and build her life here.
