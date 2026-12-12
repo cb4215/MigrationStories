@@ -74,9 +74,9 @@ Before migrating, Estefani had many memories of growing up in Mexico. She would 
 ## Subheader 4: New home, same identity
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
-  alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  image="/essays/chris_b/images/tradition.png"
+  alt="Estefani celebrating and maintaining Mexican traditions"
+  caption="This image represents how Estefani continues to express her Mexican identity and traditions while living in Texas."
 %}
 
 Even after moving to the United States, Estefani never felt that she had to leave her Mexican identity behind. She continued expressing her culture through the food she cooked, the traditions like día de los muertos and music. She said that Mexican culture stays with a person no matter where they move because "no puedes cambiar algo que ya eres." 
