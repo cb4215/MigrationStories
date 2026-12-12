@@ -99,7 +99,9 @@ This section explores how your family member identifies, their community, and th
 
 ## Subheader 5: What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+After completing this interview and the webstie thats currently being read by you guys, ive learned that the identity of someone cannot change because it is who they are no matter where they move that their traditions, food and music will always follow them to any place as Estefani said "No puedes cambiar algo que ya eres". Her story shows that leaving your country of orgin does not mean leaving everything
+behind. It shows you can still bring your tradition to a new place regardless of the place.
+
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
