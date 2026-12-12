@@ -75,16 +75,12 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 ## Subheader 3:  Meaningful object, song, food 
 
  {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
-  alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+image="/essays/estefani-perez/images/roasted-chicken.jpeg"
+alt="A freshly roasted chicken"
+caption="Roasted chicken represents one of Estefani's childhood memories in Guanajuato. She remembers waiting for her father to return from the city with roasted chicken for the family."
 %}
 
- Before migrating, estefani had many memories of growing up in Mexico.She would spend
-time with her family but one tradition that she remebers was Día de Muertos, when her
-grandparents took her to clean family graves, leave flowers, and pray. She also
-remembered waiting for her father to bring home roasted chicken from the city. These
-memories show how important family and culture were in her childhood
+Before migrating, Estefani had many memories of growing up in Mexico. She would spend time with her family, but one tradition she remembers was Día de Muertos, when her grandparents took her to clean family graves, leave flowers, and pray. She also remembered waiting for her father to bring home roasted chicken from the city. These memories show how important family and culture were in her childhood.
 
 ## Subheader 4: 4-8 words Identity and Place in Society
 
