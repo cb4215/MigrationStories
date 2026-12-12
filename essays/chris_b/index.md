@@ -47,7 +47,7 @@ lead-image-caption: Estefani Perez with her two eldest children infront of Idea 
 My mother Estefani is a strong woman who left her life in guanajuato to join my father on giving their children a better opportunity in the United States. They settled down in Austin, Texas giving birth to four kids Sam, Chris, Balian and Helem. coming to a new place she had to learn her new role in a new community, and new skills that will help her grow.
 ## Subheader 1: Crossing and settling in a new place
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+My family's migration from Guanajuato, Mexico, to Austin, Texas, was motivated by the desire for better opportunities, particularly for the children and future generations of the family. Their decision reflects a larger pattern of Mexican migration to the United States, where families moved in search of improved economic conditions, better employment opportunities, and a higher quality of life. Historically, economic differences between Mexico and the United States encouraged migration, as American employment opportunities offered families the possibility of earning more and building a more financially stable future
 
 
 ## Subheader 2: Personal context and impact on family (4-8 words)
