@@ -75,7 +75,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 ## Subheader 3:  Meaningful object, song, food 
 
  {% include essay/figure.html
-  image="/essays/YOUR-FOLDER/images/roasted-chicken.jpeg"
+  image="/essays/chris_b/images/roasted-chicken.jpeg"
   alt="A freshly roasted chicken"
   caption="Roasted chicken represents one of Estefani's childhood memories in Guanajuato. She remembers waiting for her father to return from the city with roasted chicken for the family."
 %}
